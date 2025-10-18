@@ -1,0 +1,9 @@
+[versions]
+quarkus          = "3.28.3" # https://central.sonatype.com/artifact/io.quarkus/quarkus-bom
+
+[plugins]
+quarkus          = { id = "io.quarkus",                                       version.ref = "quarkus" }
+
+[libraries]
+quarkus-bom      = { group = "io.quarkus.platform", name = "quarkus-bom",     version.ref = "quarkus" }
+quarkus-picocli  = { group = "io.quarkus",          name = "quarkus-picocli"                          }
